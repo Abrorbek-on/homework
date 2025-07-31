@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #0f1424;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 20px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.profile {
+    border-radius: 15px;
+    overflow: hidden;
+    grid-row: span 2;
+    width: 100%;
+}
+
+.profile-top {
+    background-color: #5746ea;
+    padding: 20px;
+    height: 322px;
+}
+
+.profile-bottom {
+    background-color: #1d204b;
+    padding: 20px;
+}
+
+.profile img {
+    width: 90px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    text-align: left;
+}
+
+
+.info p {
+    color: #bbb;
+    padding-left: 30px;
+    font-size: 14px;
+}
+
+.info h1 {
+    font-size: 40px;
+    padding-left: 30px;
+}
+
+.periods p {
+    margin-top: 10px;
+    color: #bbb;
+    cursor: pointer;
+    height: 37px;
+}
+
+.periods .active {
+    color: white;
+}
+
+.card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-bg {
+    height: 50px;
+    background-size: 40px;
+    background-repeat: no-repeat;
+    background-position: top right;
+}
+
+.card-content {
+    background-color: #1d204b;
+    padding: 20px;
+    border-radius: 0 0 15px 15px;
+    width: 100%;
+    height: 180px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card-content h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.card-content p {
+    color: #a3a3c2;
+    font-size: 15px;
+    text-align: center;
+}
+
+.work .card-bg {
+    background-color: #ff8b64;
+    height: 60px;
+    width: 100%;
+}
+
+.play .card-bg {
+    background-color: #56c2e6;
+    height: 60px;
+    width: 100%;
+}
+
+.study .card-bg {
+    background-color: #ff5e7d;
+    height: 60px;
+    width: 100%;
+}
+
+.exercise .card-bg {
+    background-color: #4acf81;
+    height: 60px;
+    width: 100%;
+}
+
+.social .card-bg {
+    background-color: #7536d3;
+    height: 60px;
+    width: 100%;
+}
+
+.selfcare .card-bg {
+    background-color: #f1c75b;
+    height: 60px;
+    width: 100%;
+}
